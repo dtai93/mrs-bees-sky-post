@@ -1,0 +1,18 @@
+[
+  {
+    "name": "01-cover.png",
+    "query": "?shot=cover&seed=1207"
+  },
+  {
+    "name": "02-farm.png",
+    "query": "?shot=farm&seed=1207"
+  },
+  {
+    "name": "03-bridge.png",
+    "query": "?shot=bridge&seed=1207"
+  },
+  {
+    "name": "04-ending.png",
+    "query": "?shot=ending&seed=1207"
+  }
+]

@@ -1,0 +1,32 @@
+/* Mrs Bee's Sky Post — page shell. The whole game paints on one canvas. */
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #7fd4f7 0%, #bfeefb 55%, #fff3c9 100%);
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  display: grid;
+  place-items: center;
+}
+#stage-wrap { width: min(1280px, 100vw); padding: 0; }
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  background: #aee6fb;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback-note {
+  margin: 6px 10px 10px;
+  color: #14506b;
+  font-size: 14px;
+  text-align: center;
+}
+@media (max-aspect-ratio: 1280/860) {
+  #fallback-note { display: none; }
+}
